@@ -194,11 +194,14 @@ points within ±2 (= consistent with the reported SD).</p>
 <div class="card">
 <h2><span class="section-num">3</span> Sampling Variance vs N (Exact reference for Branch B)</h2>
 
-<p>The Exact estimator's <b>sampling-variance baseline</b> (for Branch B), shown for <b>all 8 free
-parameters</b> (toggle via the legend; theta_travel shown by default). SD is normalized to its value
-at N=50 so every parameter starts at 1.0 and shares the single dashed <b>1/√N</b> reference.
-Each parameter's SD tracks that line — the √N-consistency signature of a correct MLE. Branch-B's
-SA / RL approximation variance will lie <i>above</i> this reference.</p>
+<p>The Exact estimator's <b>sampling-variance floor</b> — the irreducible spread that remains even
+with a perfectly-computed value function — shown for <b>all 8 free parameters</b> (toggle via the
+legend; theta_travel shown by default). SD is normalized to its value at N=50 so every parameter
+starts at 1.0 and shares the single dashed <b>1/√N</b> reference. Each parameter's SD tracks that
+line — the √N-consistency signature of a correct MLE.</p>
+<p><b>Quantified slope (5 N levels, median over well-identified params, log–log):</b>
+measured slope = <b>-0.468</b> (predicted −½ = −0.500), R² = 0.980. Standard MLE asymptotics predict exactly −½; the recovery experiment confirms
+it to within the Monte-Carlo noise of R=30 reps.</p>
 <div id="nsweep" class="plot-box" style="height:380px"></div>
 <script>Plotly.newPlot('nsweep',[{x:[50, 100, 200, 500, 1000],y:[1.0, 0.773, 0.443, 0.336, 0.213],name:'delta',type:'scatter',mode:'lines+markers',visible:'legendonly'},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.731, 0.369, 0.255, 0.169],name:'alpha',type:'scatter',mode:'lines+markers',visible:'legendonly'},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.911, 0.547, 0.487, 0.166],name:'beta',type:'scatter',mode:'lines+markers',visible:'legendonly'},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.558, 0.338, 0.198, 0.179],name:'beta1_shop',type:'scatter',mode:'lines+markers',visible:'legendonly'},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.578, 0.32, 0.183, 0.177],name:'beta0_shop',type:'scatter',mode:'lines+markers',visible:'legendonly'},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.824, 0.644, 0.353, 0.282],name:'beta1_leis',type:'scatter',mode:'lines+markers',visible:'legendonly'},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.842, 0.639, 0.352, 0.282],name:'beta0_leis',type:'scatter',mode:'lines+markers',visible:'legendonly'},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.818, 0.551, 0.431, 0.398],name:'theta_travel',type:'scatter',mode:'lines+markers',visible:true},{x:[50, 100, 200, 500, 1000],y:[1.0, 0.707, 0.5, 0.316, 0.224],name:'1/√N reference',type:'scatter',mode:'lines',line:{color:'#000',dash:'dash',width:2}}],{margin:{t:10},
  xaxis:{title:'N (person-days, log)',type:'log'},
@@ -231,6 +234,11 @@ SD ∝ 1/√N is a straight line of slope −½; a curve hugging it = √N-consi
 <tr><td class='lc'>1000</td><td>0.9971</td><td>-0.0029</td><td>0.0302</td><td>0.0216</td><td>80.0</td><td>30/30</td></tr>
 </table></div>
 </div>
+<p><b>This floor is the reference for Report 2 (Exact vs SA vs RL).</b> The approximation variance
+of SA and RL is defined as the <em>excess</em> above this floor — Var(θ̂<sub>approx</sub>) −
+Var(θ̂<sub>Exact</sub>) — and is expected to shrink as 1/K (SA) or 1/B (RL) as the approximation
+budget grows. See <code>docs/research/approximation_error_framework_20260624.md</code> for the
+full MSE decomposition and scaling-law derivation.</p>
 </div>
 
 <div class="card">
