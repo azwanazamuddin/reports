@@ -22,6 +22,7 @@ actually requires.
 
 ## Reports and decks, newest first
 
+- **Living page** · [Knowledge map: from basics to my research](/phd/knowledge-map). How the maths, six core fields (discrete choice, dynamic choice, entropy, optimal transport, traffic equilibrium, game theory) and my research connect, one arrow per idea that carries over.
 - **Living page** · [Learning plan: schedule and roadmap](/phd/learning-plan). The current study schedule to the game theory camp (12 Dec) and the ISTTT abstract (15 Jan), and the full roadmap.
 - **24 Nov 2026** · [Weekly progress: 20 to 24 November](/phd/2026-11-24-weekly-progress). Supervisor review of the Part B paper and the revision it started; learning: linear algebra finished, game theory, and the entropy path behind the second paper.
 - **19 Nov 2026** · [Weekly progress: 12 to 19 November](/phd/2026-11-19-weekly-progress). The Part B paper's full draft (v1) finished and sent for supervisor review; case study numbers now kept internal while it is under review; learning: linear algebra, the Part B paper proofs pulled forward for the review, game theory, and the ISTTT question.
