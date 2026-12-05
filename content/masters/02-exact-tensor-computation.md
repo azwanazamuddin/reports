@@ -43,11 +43,11 @@ differs by group and by individual.
 
 ## Carried into the PhD
 
-The shared graph is the "shared structure" ingredient in [[2026-10-13-paper-a-deck|Paper A]]'s argument, and the condition tiers above are an early version of its question about feasibility that differs by group and by individual.
+The shared graph is the "shared structure" ingredient in <a href="/phd/2026-10-13-paper-a-deck" data-router-ignore data-no-popover>Paper A's argument</a> (password), and the condition tiers above are an early version of its question about feasibility that differs by group and by individual.
 
 The GPU implementation built in this phase was later replaced as the platform: the CUDA code paths
 were deleted in October 2026 and the engine now runs on CPU, which made the gradient bitwise
-reproducible. See [[2026-10-13-gradient-speedup|how the gradient is managed, and how it compares with these CUDA runs]].
+reproducible. See <a href="/phd/2026-10-13-gradient-speedup" data-router-ignore data-no-popover>how the gradient is managed, and how it compares with these CUDA runs</a> (password).
 
 ---
 

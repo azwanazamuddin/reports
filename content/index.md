@@ -30,13 +30,13 @@ actually requires.
 - **16 Nov 2026** · [Weekly progress: 12 to 17 November (half week)](/phd/2026-11-16-weekly-progress). Every Part B paper run finished: synthetic experiments (cost, recovery, what is lost without constraints), the case study estimate with robust standard errors, and the policy simulation of three constraint policies; one learning order towards the game theory study camp and ISTTT.
 - **11 Nov 2026** · [Weekly progress: 5 to 11 November](/phd/2026-11-11-weekly-progress). Positive public transport time traced to free overtime at work and fixed; the remaining positive cost traced to commutes charged money the employer pays; the model change, checked exactly and estimated: cost now negative and significant; optimal transport learning.
 - **9 Nov 2026** · [Weekly progress: 5 to 9 November (half week)](/phd/2026-11-09-weekly-progress). Why the public transport time coefficient is positive: the data checked, the passenger switch, and free overtime at work; optimal transport learning.
-- **5 Nov 2026** · [Weekly progress: Theorem 1, the latest estimate, what is next](/phd/2026-11-04-weekly-progress). With the [Part B paper progress deck](/slides/paper-a-progress/).
+- **5 Nov 2026** · [Weekly progress: Theorem 1, the latest estimate, what is next](/phd/2026-11-04-weekly-progress). With the <a href="/slides/paper-a-progress/" data-router-ignore data-no-popover>Part B paper progress deck</a> (password).
 - **2 Nov 2026** · [Weekly progress: 26 October to 2 November](/phd/2026-11-02-weekly-progress). The week before: the 30 October estimate, and the Part B paper's main theorem settled.
 - **23 Oct 2026** · [SIP seminar](/slides/sip-seminar/). The stakeholder talk with the first full-sample
   results. [PDF, handouts and how it was made](/phd/2026-10-23-sip-seminar/).
-- **13 Oct 2026** · [Part B paper: the deck](/slides/constraint-framing/). 42 slides for the supervisor working
-  session. [Decisions, corrections and what is still open](/phd/2026-10-13-paper-a-deck/).
-- **13 Oct 2026** · [Why the estimator got faster: how the gradient is managed](/phd/2026-10-13-gradient-speedup/).
+- **13 Oct 2026** · <a href="/slides/constraint-framing/" data-router-ignore data-no-popover>Part B paper: the deck</a> (password). 42 slides for the supervisor working
+  session. <a href="/phd/2026-10-13-paper-a-deck" data-router-ignore data-no-popover>Decisions, corrections and what is still open</a> (password).
+- **13 Oct 2026** · <a href="/phd/2026-10-13-gradient-speedup" data-router-ignore data-no-popover>Why the estimator got faster: how the gradient is managed</a> (password).
   A 16.7× speed-up with identical results, compared with the old CUDA runs. No estimation result yet.
 - **29 Sep 2026** · [hEART 2026](/slides/heart/). Paris, 29 September to 1 October: *Reachability-Based
   Sparse Computation for Activity-Based Dynamic Discrete Choice Models*, the computational framing of
@@ -48,7 +48,7 @@ actually requires.
 - **Jul 2026** · [ICMC 2026](/slides/icmc/). Gold Coast, 20–22 July: *A Reachability-Based
   Computational Framework for Population-Scale Activity-Based Dynamic Discrete Choice Models*.
 - **Jul 2026** · [APTE 2026](/slides/apte/). Jeju Island, 8–10 July.
-- **Jun 2026** · [Inside the DDCM engine](/slides/ddcm-codebase/). A codebase walkthrough.
+- **Jun 2026** · <a href="/slides/ddcm-codebase/" data-router-ignore data-no-popover>Inside the DDCM engine</a> (password). A codebase walkthrough.
 - **Apr 2026** · [DDCM framework](/slides/ddcm/).
 
 The Master's work, from first ideas to the defended thesis, is in [five phases](/masters/).

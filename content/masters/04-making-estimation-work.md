@@ -12,19 +12,19 @@ This phase is mostly a record of finding out why the optimizer would not converg
 
 ## The sequence
 
-1. **Estimation failed at once** (27 April). BFGS blew the log-likelihood from −50,586 to −158,492 in
-   nine iterations. Two gradient bugs were found: the forbidden-home-zone masks were never applied
+1. **Estimation failed at once** (27 April). BFGS made the log-likelihood much worse within
+   a few iterations. Two gradient bugs were found: the forbidden-home-zone masks were never applied
    inside the gradient, and zone IDs were off by one.
 2. **K=10 converged, with a puzzle** (11 May). All ten parameters were significant. But the model
-   began work at about 14:51 against an observed 08:30, which the note poses as the central
+   began work hours later than observed, which the note poses as the central
    question for that meeting.
 3. **The puzzle was a bug** (investigation, 20 April – 13 May). The graph had been built with one
    person's home zone only, so the observed work steps of almost every other worker were silently
-   dropped from the likelihood. The 14:51 start was a symptom, not a finding about behaviour. See
+   dropped from the likelihood. The late start was a symptom, not a finding about behaviour. See
    [[investigation-overview|the root-cause investigation]], [[work-timing-analysis|the work-timing report]]
    and [[profile-likelihood-scans|the profile scans]].
 4. **The analytical gradient still failed** (1 June). The gradient was exact one zone at a time and
-   38% wrong when eight zones were batched on the Apple GPU backend, with CUDA clean. See
+   clearly wrong when eight zones were batched on the Apple GPU backend, with CUDA clean. See
    [[gradient-bug-investigation|the gradient investigation]].
 5. **Recovery on synthetic data** (20 June – 2 July). Generate data from known parameters and see
    whether the estimator gets them back. A single-scale transport specification removed an
@@ -46,9 +46,9 @@ This phase is mostly a record of finding out why the optimizer would not converg
 Each groups one or more of the 19 interactive reports (a series counts as one investigation):
 
 - [[investigation-overview|Root-cause investigation overview]] — the zone-matching bug.
-- [[work-timing-analysis|Work-timing analysis]] — the 14:51 gap and why it was an artifact.
+- [[work-timing-analysis|Work-timing analysis]] — the work-start gap and why it was an artifact.
 - [[profile-likelihood-scans|Profile-likelihood scans]] — two scans, before and after the fix.
-- [[gradient-bug-investigation|Gradient bug investigation]] — the 38% error.
+- [[gradient-bug-investigation|Gradient bug investigation]] — the batching error.
 - [[parameter-recovery|Parameter recovery]] — three R=30 studies.
 - [[exact-vs-sampling-vs-rl|Exact vs sampling vs RL]] — two versions of one experiment.
 - [[behavioural-validation-series|Behavioural validation series]] — nine runs.

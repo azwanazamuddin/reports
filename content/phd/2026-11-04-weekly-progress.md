@@ -7,7 +7,7 @@ updated: 2026-11-19
 tags: [phd, paper-a, weekly, estimation, constraint-heterogeneity]
 ---
 
-**[Open the Part B paper progress deck](/slides/paper-a-progress/)** (42 slides, 5 November)
+**<a href="/slides/paper-a-progress/" data-router-ignore data-no-popover>Open the Part B paper progress deck</a>** (password) (42 slides, 5 November)
 
 
 > [!note] Case study numbers kept internal (19 November)

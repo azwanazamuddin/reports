@@ -32,7 +32,7 @@ The full statement, with figures, is on [the PhD research page](/) under *the Ma
 - [Master's thesis defense](/slides/thesis/) — August 2026
 - [APTE 2026](/slides/apte/) — Jeju Island, 8–10 July
 - [DDCM framework](/slides/ddcm/) — April 2026
-- [Inside the DDCM engine](/slides/ddcm-codebase/) — codebase walkthrough, June 2026
+- <a href="/slides/ddcm-codebase/" data-router-ignore data-no-popover>Inside the DDCM engine</a> (password) — codebase walkthrough, June 2026
 
 ## Notes in this phase
 

@@ -10,6 +10,8 @@
 #   masters/  the Master's-era site: self-contained Plotly/KaTeX report pages, the
 #             old landing page, meeting notes, the thesis draft.
 #   ddcm/     redirect stubs holding the old public report URLs open.
+#   phd/      password-protected pages (StatiCrypt, AES), already encrypted. Their
+#             plain sources live in the private vault, never in this public repo.
 #
 # The 404 page has to do two jobs at once, so it is assembled here: Quartz's own
 # 404 for missing notes, plus the spa-github-pages decoder that rescues deep links
@@ -65,7 +67,7 @@ echo "==> copying static trees"
 # masters/ holds two disjoint kinds of file: passthrough Plotly output under
 # masters/ddcm/ with underscored names, and Quartz-generated pages with
 # hyphenated slugs, so neither can clobber the other.
-for d in masters slides ddcm; do
+for d in masters slides ddcm phd; do
   if [ -d "$ROOT/$d" ]; then
     n=$(git -C "$ROOT" ls-files -- "$d" | wc -l | tr -d ' ')
     if [ "$n" -gt 0 ]; then

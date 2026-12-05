@@ -17,9 +17,9 @@ after a few iterations and the `mu_home` parameter jammed against its bound ever
 Hold the value function, the graph, the person and the parameter fixed, and vary only how many home
 zones are processed in one GPU pass:
 
-- **One zone at a time:** gradient +704.61, **0.0%** error against finite differences.
-- **Eight zones at a time (the default), Apple GPU:** +436.24, **38.1%** wrong.
-- **Eight zones, CPU:** +704.61, exact.
+- **One zone at a time:** the gradient matches finite differences.
+- **Eight zones at a time (the default), Apple GPU:** the gradient is clearly wrong.
+- **Eight zones, CPU:** exact again.
 
 So the mathematics and the Python logic were right, and the defect was in the GPU backend. The
 report's best explanation is an int32 integer overflow at real graph scale, the same family as three

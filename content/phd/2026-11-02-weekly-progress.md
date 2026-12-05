@@ -7,7 +7,7 @@ updated: 2026-11-19
 tags: [phd, paper-a, weekly, estimation, constraint-heterogeneity]
 ---
 
-**[Open the Part B paper deck](/slides/paper-a-progress/)** (current version; it had 43 slides when this was written)
+**<a href="/slides/paper-a-progress/" data-router-ignore data-no-popover>Open the Part B paper deck</a>** (password) (current version; it had 43 slides when this was written)
 
 > [!note] Case study numbers kept internal (19 November)
 > While the Part B paper is under review, the estimates, fit figures and the estimation reports of the case study are kept in internal notes and are no longer shown here. Synthetic (toy) results stay public.

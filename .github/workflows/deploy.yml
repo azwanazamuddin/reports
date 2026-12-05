@@ -75,6 +75,12 @@ jobs:
             || { echo "404 lost the archive -> masters redirect"; exit 1; }
           test -z "$(find public -path '*/node_modules/*' -print -quit)" \
             || { echo "node_modules leaked into the artifact"; exit 1; }
+          # private decks and pages must ship encrypted, never as plain text
+          for p in phd/2026-10-13-paper-a-deck.html phd/2026-10-13-gradient-speedup.html \
+                   slides/paper-a-progress/index.html slides/phd-framework/index.html \
+                   slides/constraint-framing/index.html slides/ddcm-codebase/index.html; do
+            grep -q staticrypt "public/$p" || { echo "not encrypted: $p"; exit 1; }
+          done
           echo "build looks sane: $(find public -type f | wc -l) files"
 
       - uses: actions/upload-pages-artifact@v3
