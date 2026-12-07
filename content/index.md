@@ -22,6 +22,7 @@ actually requires.
 
 ## Reports and decks, newest first
 
+- **7 Dec 2026** · [The basic maths behind the evolutionary game theory study camp](/phd/2026-12-07-egt-camp-math). Every basic math tool the camp readings use, day by day, what each is for, and a book to learn it from; with a step-by-step [deck](/slides/camp-math/). Prepared with Claude (AI).
 - **Living page** · [Knowledge map: from basics to my research](/phd/knowledge-map). How the maths, six core fields (discrete choice, dynamic choice, entropy, optimal transport, traffic equilibrium, game theory) and my research connect, one arrow per idea that carries over.
 - **Living page** · [Learning plan: schedule and roadmap](/phd/learning-plan). The current study schedule to the game theory camp (12 Dec) and the ISTTT abstract (15 Jan), and the full roadmap.
 - **7 Dec 2026** · [Weekly progress: 2 to 7 December](/phd/2026-12-07-weekly-progress). Game theory ch. 5-6 finished and Young's overview started; a rebuilt learning system and a reading system after "How to Read a Paper Using AI"; a latent class code review and a new evacuation POMDP side project with lab members.
