@@ -56,10 +56,11 @@ Each link opens the deck at the tool's first slide. Every tool starts from zero,
 | [Random matching: F(x) = Ax](https://azwanazamuddin.github.io/reports/slides/camp-math/#/matching) | what each strategy earns when you meet a random person |
 | [Kakutani for population games](https://azwanazamuddin.github.io/reports/slides/camp-math/#/kakutani) | why every population game has an equilibrium |
 | [The running example C2](https://azwanazamuddin.github.io/reports/slides/camp-math/#/c2) | the coordination game used all through the deck |
-| [Average and gaps](https://azwanazamuddin.github.io/reports/slides/camp-math/#/gaps) | only payoff differences make people switch |
-| [The vector of ones, rows and columns](https://azwanazamuddin.github.io/reports/slides/camp-math/#/ones) | "the same amount to everyone", written as a vector |
 | [Inner products and right angles](https://azwanazamuddin.github.io/reports/slides/camp-math/#/inner-product) | when two arrows point the same way, and when at 90° |
-| [Projection and the matrix Φ](https://azwanazamuddin.github.io/reports/slides/camp-math/#/projection) | keeping only the part of the payoffs that matters |
+| [Moves and the one direction no move takes](https://azwanazamuddin.github.io/reports/slides/camp-math/#/moves) | switching players always adds up to zero; "everyone up together" is never a move |
+| [Payoffs as arrows: average and gaps](https://azwanazamuddin.github.io/reports/slides/camp-math/#/gaps) | only payoff differences make people switch |
+| [The vector of ones, rows and columns](https://azwanazamuddin.github.io/reports/slides/camp-math/#/ones) | "the same amount to everyone", written as a vector |
+| [Projection and the matrix Φ](https://azwanazamuddin.github.io/reports/slides/camp-math/#/projection) | keeping only the part of the payoffs that matters, and why it is built from the vector of ones |
 | [The geometry of population games](https://azwanazamuddin.github.io/reports/slides/camp-math/#/geometry) | payoffs drawn as arrows; Nash where no allowed move pays |
 
 **[Part 3 · Day 2, Sun 13 Dec: how a population moves](https://azwanazamuddin.github.io/reports/slides/camp-math/#/part-day2)**
