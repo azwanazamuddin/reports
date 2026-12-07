@@ -30,7 +30,6 @@ This page lists **every basic math tool the camp uses**, day by day, and says **
 | Boyd | Boyd and Vandenberghe, *Convex Optimization*, Cambridge UP (2004) | yes, on the authors' page |
 | MCS | Lehman, Leighton and Meyer, *Mathematics for Computer Science* (2015) | yes, on MIT OpenCourseWare |
 | LPW | Levin, Peres and Wilmer, *Markov Chains and Mixing Times*, 2nd ed., AMS (2017) | yes, on the authors' page |
-| Strogatz | Strogatz, *Nonlinear Dynamics and Chaos*, 2nd ed., Westview (2015) | no |
 | Sandholm (2010) | Sandholm, *Population Games and Evolutionary Dynamics*, MIT Press (2010) | no |
 | Tadelis | Tadelis, *Game Theory: An Introduction*, Princeton UP (2013) | no |
 
@@ -49,7 +48,7 @@ This page lists **every basic math tool the camp uses**, day by day, and says **
 
 | block | math tool | what it is for | used in | learn more |
 |---|---|---|---|---|
-| Why learning and evolution? | The words of the map: Markov process, differential equation, stationary distribution | The overview sorts the field into deterministic (differential equations) and stochastic (Markov processes, long-run distributions) models; the words are defined once. | Durlauf-Blume, *Learning and Evolution in Games: An Overview* | Strogatz ch. 2; LPW §1.1 |
+| Why learning and evolution? | The words of the map: Markov process, differential equation, stationary distribution | The overview sorts the field into deterministic (differential equations) and stochastic (Markov processes, long-run distributions) models; the words are defined once. | Durlauf-Blume, *Learning and Evolution in Games: An Overview* | LPW §1.1 |
 | Why learning and evolution? | The ESS inequalities | An evolutionarily stable strategy is defined by two inequalities between payoffs: do better against itself, or else do better against the mutant. | Durlauf-Blume, *Game Theory and Biology* | DB, *ESS* |
 | Population games | The simplex and population states | A population state is a vector of shares that add up to one; the set of states is a segment, a triangle, or its higher-dimensional version. | Sandholm §13.2.1 | Sandholm (2010) ch. 2 |
 | Population games | Random matching: $F(x) = Ax$ | Matching with a random opponent turns a two-player matrix game into payoffs for a population. | Sandholm §13.2.2, Ex. 13.1 | MML §2.2.1 |
@@ -66,16 +65,16 @@ This page lists **every basic math tool the camp uses**, day by day, and says **
 | From revision protocols to mean dynamics | Rates and Poisson clocks | Agents revise at random times; the waiting time between revisions is exponential, and rates add up. | Sandholm §13.3.1, §13.3.3 | Sandholm (2010) §10.1 |
 | From revision protocols to mean dynamics | Inflow minus outflow | The mean dynamic is "agents switching in minus agents switching out"; the replicator dynamic falls out of an imitation rule. | Sandholm §13.3.3 | Sandholm (2010) ch. 4-5 |
 | From revision protocols to mean dynamics | Law of large numbers and deterministic approximation | With many agents, the random path of shares stays close to the solution of the mean dynamic. | Sandholm §13.3.4; Durlauf-Blume, *Deterministic Evolutionary Dynamics* | MCS §19.4; Sandholm (2010) §10.2 |
-| From revision protocols to mean dynamics | Differential equations on a line: rest points and stability | With two strategies the dynamic is one equation $\dot x = V(x)$; the sign of $V$ tells which way the share moves and which rest points attract. | Sandholm §13.3-13.5 | Strogatz §2.1-2.2 |
-| From revision protocols to mean dynamics | Lipschitz continuity | The condition that makes the solution of a differential equation exist and be unique, and why the best response dynamic needs special care. | Sandholm §13.3.3, §13.4.1 | Strogatz §2.5 |
+| From revision protocols to mean dynamics | Differential equations on a line: rest points and stability | With two strategies the dynamic is one equation $\dot x = V(x)$; the sign of $V$ tells which way the share moves and which rest points attract. | Sandholm §13.3-13.5 | – |
+| From revision protocols to mean dynamics | Lipschitz continuity | The condition that makes the solution of a differential equation exist and be unique, and why the best response dynamic needs special care. | Sandholm §13.3.3, §13.4.1 | – |
 | From revision protocols to mean dynamics | Positive correlation: inner product of motion and payoffs | A dynamic respects incentives if the direction of motion and the payoffs point the same way: inner product positive. | Sandholm §13.4.2 | MML §3.4 |
 | Families of evolutionary dynamics | Exponential, log and the logit choice rule | The logit rule chooses each strategy with probability proportional to $\exp(\text{payoff}/\eta)$; small $\eta$ approaches the best response. | Sandholm §13.5.2, Ex. 13.12 | Boyd §3.1.5 |
 | Families of evolutionary dynamics | The argmax correspondence and differential inclusions | The best response dynamic moves toward a best response, which may be a set: the motion is a set of directions. | Sandholm §13.5.2 | Tadelis §6.4 |
 | Families of evolutionary dynamics | The positive part $[\,\cdot\,]_+$ | Excess payoff (BNN) and pairwise comparison (Smith) dynamics switch only toward strategies that do better: negative gaps are cut to zero. | Sandholm §13.5.3 | DB, *Deterministic Evolutionary Dynamics* |
 | Potential games | Gradient, Jacobian and the symmetry test | A potential game has payoffs that are the gradient of one function; the test is that the Jacobian is symmetric. | Sandholm §13.6.1-13.6.3 | MML §5.2-5.3 |
 | Potential games | Maximising on the simplex: KKT and complementary slackness | Nash equilibria of a potential game are the points that satisfy the KKT conditions of maximising the potential. | Sandholm §13.6.4 | MML §7.2; Boyd §5.5 |
-| Potential games | Lyapunov functions | A function that rises along every solution proves convergence without solving the equation; in potential games the potential does this job. | Sandholm §13.6.5 | Strogatz §7.2 |
-| Potential games | Linearisation and eigenvalues | Near a rest point the dynamic behaves like its linear approximation; its eigenvalues decide local stability. | Sandholm §13.6.6, §13.7.5 | Strogatz §2.4, ch. 5-6; MML §4.2 |
+| Potential games | Lyapunov functions | A function that rises along every solution proves convergence without solving the equation; in potential games the potential does this job. | Sandholm §13.6.5 | – |
+| Potential games | Linearisation and eigenvalues | Near a rest point the dynamic behaves like its linear approximation; its eigenvalues decide local stability. | Sandholm §13.6.6, §13.7.5 | MML §4.2 |
 
 ## Day 3, Monday 14 December: stability, learning and noise
 
