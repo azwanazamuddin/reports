@@ -14,13 +14,13 @@ tags: [learning, game-theory, evolutionary-game-theory, math-basics, slides]
 
 ## What this is
 
-The study camp (12-14 December 2026) reads Sandholm's chapter "Evolutionary Game Theory" in the *Handbook of Game Theory*, vol. 4 (2015), §13.1-13.7 and §13.10.1-13.10.2, eight entries from Durlauf and Blume (eds.), *Game Theory* (The New Palgrave, 2010), and Tadelis, *Game Theory: An Introduction* (2013), ch. 1-6 at home. The readings use quite a lot of basic maths without stopping to explain it: vectors on a simplex, projections, differential equations, Markov chains, a little optimisation.
+The study camp (12-14 December 2026) reads Sandholm's chapter "Population Games and Deterministic Evolutionary Dynamics" in the *Handbook of Game Theory with Economic Applications*, vol. 4 (2015), ch. 13, pp. 703-778, §13.1-13.7 and §13.10.1-13.10.2, eight entries from Durlauf and Blume (eds.), *Game Theory* (The New Palgrave, 2010), and Tadelis, *Game Theory: An Introduction* (2013), ch. 1-6 at home. The readings use quite a lot of basic maths without stopping to explain it: vectors on a simplex, projections, differential equations, Markov chains, a little optimisation.
 
 This page lists **every basic math tool the camp uses**, day by day, and says **what each tool is for** in the reading. The deck then explains each tool from zero, step by step, on an example from the readings, with the formal statement after the picture.
 
 **How to use it.** Before a block, find its rows below, open the deck at those tools, and read them before the reading itself. Each tool has a "from zero" or "step by step" slide with numbers, then a summary slide; 3 to 8 minutes per tool. The deck is meant to be enough on its own: you should not need any book open to follow it.
 
-**Sources in the tables.** "Sandholm §13.x" is the Handbook chapter. "Durlauf-Blume, *title*" ("DB" in the last column) is the New Palgrave entry. "Tadelis ch. x" is the home reading.
+**Sources in the tables.** "Sandholm §13.x" is the Handbook chapter. "Durlauf-Blume, *title*" ("DB" in the last column) is the New Palgrave entry. "Tadelis ch. x" is the home reading. "Sandholm (2010) §x" in the last column is the full book: only a backup if you want more depth, not part of the camp readings.
 
 **Books for "learn more"** (optional, only to go deeper):
 
@@ -30,14 +30,14 @@ This page lists **every basic math tool the camp uses**, day by day, and says **
 | Boyd | Boyd and Vandenberghe, *Convex Optimization*, Cambridge UP (2004) | yes, on the authors' page |
 | MCS | Lehman, Leighton and Meyer, *Mathematics for Computer Science* (2015) | yes, on MIT OpenCourseWare |
 | LPW | Levin, Peres and Wilmer, *Markov Chains and Mixing Times*, 2nd ed., AMS (2017) | yes, on the authors' page |
-| Sandholm (2010) | Sandholm, *Population Games and Evolutionary Dynamics*, MIT Press (2010) | no |
+| Sandholm (2010) | Sandholm, *Population Games and Evolutionary Dynamics*, MIT Press (2010): the full book behind the Handbook chapter. **Not a camp reading**, a backup for going deeper; its chapter appendices teach the maths (2.A projections, 3.A calculus, 4.A differential equations, 8.A matrices, 10.C and 11.A Markov chains, 12.A trees) | no |
 | Tadelis | Tadelis, *Game Theory: An Introduction*, Princeton UP (2013) | no |
 
 ## Before day 1: the home reading (Tadelis ch. 1-6)
 
 | math tool | what it is for | used in | learn more |
 |---|---|---|---|
-| Functions and the argmax | A best response is the strategy that maximises payoff against what others do: "argmax" names the maximiser, not the maximum. | Tadelis ch. 4-5; every block | Tadelis ch. 4; Tadelis §19.3 |
+| Functions and the argmax | A best response is the strategy that maximises payoff against what others do: "argmax" names the maximiser, not the maximum. | Tadelis ch. 4-5; every block | Tadelis ch. 4; Tadelis §19.3; Sandholm (2010) §2.1.3 |
 | Expected value as a weighted average | The payoff of a mixed strategy, or of a lottery, is an average of payoffs weighted by probabilities. | Tadelis ch. 2 and 6; Durlauf-Blume, *Mixed Strategy Equilibrium* | MML §6.4 |
 | Vectors and matrices: $x^\top A y$ | Writing a two-player game's expected payoff in one line; the same product gives population payoffs $F(x) = Ax$ on day 1. | Tadelis ch. 6; Sandholm §13.2.2 | MML §2.2 |
 | Solving for a mixed equilibrium by indifference | In a mixed equilibrium each player mixes so that the other is indifferent: one linear equation per player. | Tadelis ch. 6 | Tadelis §6.2 |
@@ -49,49 +49,49 @@ This page lists **every basic math tool the camp uses**, day by day, and says **
 | block | math tool | what it is for | used in | learn more |
 |---|---|---|---|---|
 | Why learning and evolution? | The words of the map: Markov process, differential equation, stationary distribution | The overview sorts the field into deterministic (differential equations) and stochastic (Markov processes, long-run distributions) models; the words are defined once. | Durlauf-Blume, *Learning and Evolution in Games: An Overview* | LPW §1.1 |
-| Why learning and evolution? | The ESS inequalities | An evolutionarily stable strategy is defined by two inequalities between payoffs: do better against itself, or else do better against the mutant. | Durlauf-Blume, *Game Theory and Biology* | DB, *ESS* |
-| Population games | The simplex and population states | A population state is a vector of shares that add up to one; the set of states is a segment, a triangle, or its higher-dimensional version. | Sandholm §13.2.1 | Sandholm (2010) ch. 2 |
-| Population games | Random matching: $F(x) = Ax$ | Matching with a random opponent turns a two-player matrix game into payoffs for a population. | Sandholm §13.2.2, Ex. 13.1 | MML §2.2.1 |
-| Population games | Correspondences and Kakutani's theorem | A best response can be a whole set; existence of Nash equilibrium in population games uses Kakutani. | Sandholm §13.2.1, Theorem 13.1 | Tadelis §6.4 |
-| Population games | Only payoff differences move people; average plus gap | Adding the same bonus to every strategy changes nothing, so payoffs split into an average and gaps. | Sandholm §13.2.3 | MML §3.2 |
-| Population games | The vector of ones; why shifts never feel the average | "The same amount to every strategy" is the vector of ones; any shift of players adds up to zero and so ignores it. | Sandholm §13.2.3 | MML §3.4 |
-| Population games | Inner product and orthogonal projection | The projected payoff $\Phi F$ keeps only the payoff differences: the incentives drawn in Fig. 13.1-13.2. | Sandholm §13.2.3 | MML §3.2, §3.4, §3.8 |
-| Population games | Tangent and normal cones | A state is Nash exactly when the payoff vector points out of the simplex (Theorem 13.2). | Sandholm §13.2.3 | Boyd ch. 2 |
+| Why learning and evolution? | The ESS inequalities | An evolutionarily stable strategy is defined by two inequalities between payoffs: do better against itself, or else do better against the mutant. | Durlauf-Blume, *Game Theory and Biology* | DB, *ESS*; Sandholm (2010) §3.3.3, §8.3 |
+| Population games | The simplex and population states | A population state is a vector of shares that add up to one; the set of states is a segment, a triangle, or its higher-dimensional version. | Sandholm §13.2.1 | Sandholm (2010) §2.1.1 |
+| Population games | Random matching: $F(x) = Ax$ | Matching with a random opponent turns a two-player matrix game into payoffs for a population. | Sandholm §13.2.2, Ex. 13.1 | MML §2.2.1; Sandholm (2010) §2.2.1 |
+| Population games | Correspondences and Kakutani's theorem | A best response can be a whole set; existence of Nash equilibrium in population games uses Kakutani. | Sandholm §13.2.1, Theorem 13.1 | Tadelis §6.4; Sandholm (2010) §2.1.3 |
+| Population games | Only payoff differences move people; average plus gap | Adding the same bonus to every strategy changes nothing, so payoffs split into an average and gaps. | Sandholm §13.2.3 | MML §3.2; Sandholm (2010) §2.3.3 |
+| Population games | The vector of ones; why shifts never feel the average | "The same amount to every strategy" is the vector of ones; any shift of players adds up to zero and so ignores it. | Sandholm §13.2.3 | MML §3.4; Sandholm (2010) §2.3.2 |
+| Population games | Inner product and orthogonal projection | The projected payoff $\Phi F$ keeps only the payoff differences: the incentives drawn in Fig. 13.1-13.2. | Sandholm §13.2.3 | MML §3.2, §3.4, §3.8; Sandholm (2010) §2.3.3, §2.A.3 |
+| Population games | Tangent and normal cones | A state is Nash exactly when the payoff vector points out of the simplex (Theorem 13.2). | Sandholm §13.2.3 | Boyd ch. 2; Sandholm (2010) §2.3.5-2.3.6 |
 
 ## Day 2, Sunday 13 December: revision protocols and evolutionary dynamics
 
 | block | math tool | what it is for | used in | learn more |
 |---|---|---|---|---|
-| From revision protocols to mean dynamics | Rates and Poisson clocks | Agents revise at random times; the waiting time between revisions is exponential, and rates add up. | Sandholm §13.3.1, §13.3.3 | Sandholm (2010) §10.1 |
-| From revision protocols to mean dynamics | Inflow minus outflow | The mean dynamic is "agents switching in minus agents switching out"; the replicator dynamic falls out of an imitation rule. | Sandholm §13.3.3 | Sandholm (2010) ch. 4-5 |
+| From revision protocols to mean dynamics | Rates and Poisson clocks | Agents revise at random times; the waiting time between revisions is exponential, and rates add up. | Sandholm §13.3.1, §13.3.3 | Sandholm (2010) §4.1.2, §10.A |
+| From revision protocols to mean dynamics | Inflow minus outflow | The mean dynamic is "agents switching in minus agents switching out"; the replicator dynamic falls out of an imitation rule. | Sandholm §13.3.3 | Sandholm (2010) §4.2.1, §5.4 |
 | From revision protocols to mean dynamics | Law of large numbers and deterministic approximation | With many agents, the random path of shares stays close to the solution of the mean dynamic. | Sandholm §13.3.4; Durlauf-Blume, *Deterministic Evolutionary Dynamics* | MCS §19.4; Sandholm (2010) §10.2 |
-| From revision protocols to mean dynamics | Differential equations on a line: rest points and stability | With two strategies the dynamic is one equation $\dot x = V(x)$; the sign of $V$ tells which way the share moves and which rest points attract. | Sandholm §13.3-13.5 | – |
-| From revision protocols to mean dynamics | Lipschitz continuity | The condition that makes the solution of a differential equation exist and be unique, and why the best response dynamic needs special care. | Sandholm §13.3.3, §13.4.1 | – |
-| From revision protocols to mean dynamics | Positive correlation: inner product of motion and payoffs | A dynamic respects incentives if the direction of motion and the payoffs point the same way: inner product positive. | Sandholm §13.4.2 | MML §3.4 |
-| Families of evolutionary dynamics | Exponential, log and the logit choice rule | The logit rule chooses each strategy with probability proportional to $\exp(\text{payoff}/\eta)$; small $\eta$ approaches the best response. | Sandholm §13.5.2, Ex. 13.12 | Boyd §3.1.5 |
-| Families of evolutionary dynamics | The argmax correspondence and differential inclusions | The best response dynamic moves toward a best response, which may be a set: the motion is a set of directions. | Sandholm §13.5.2 | Tadelis §6.4 |
-| Families of evolutionary dynamics | The positive part $[\,\cdot\,]_+$ | Excess payoff (BNN) and pairwise comparison (Smith) dynamics switch only toward strategies that do better: negative gaps are cut to zero. | Sandholm §13.5.3 | DB, *Deterministic Evolutionary Dynamics* |
-| Potential games | Gradient, Jacobian and the symmetry test | A potential game has payoffs that are the gradient of one function; the test is that the Jacobian is symmetric. | Sandholm §13.6.1-13.6.3 | MML §5.2-5.3 |
-| Potential games | Maximising on the simplex: KKT and complementary slackness | Nash equilibria of a potential game are the points that satisfy the KKT conditions of maximising the potential. | Sandholm §13.6.4 | MML §7.2; Boyd §5.5 |
-| Potential games | Lyapunov functions | A function that rises along every solution proves convergence without solving the equation; in potential games the potential does this job. | Sandholm §13.6.5 | – |
-| Potential games | Linearisation and eigenvalues | Near a rest point the dynamic behaves like its linear approximation; its eigenvalues decide local stability. | Sandholm §13.6.6, §13.7.5 | MML §4.2 |
+| From revision protocols to mean dynamics | Differential equations on a line: rest points and stability | With two strategies the dynamic is one equation $\dot x = V(x)$; the sign of $V$ tells which way the share moves and which rest points attract. | Sandholm §13.3-13.5 | Sandholm (2010) §4.A.1 |
+| From revision protocols to mean dynamics | Lipschitz continuity | The condition that makes the solution of a differential equation exist and be unique, and why the best response dynamic needs special care. | Sandholm §13.3.3, §13.4.1 | Sandholm (2010) §4.A.2, §6.A |
+| From revision protocols to mean dynamics | Positive correlation: inner product of motion and payoffs | A dynamic respects incentives if the direction of motion and the payoffs point the same way: inner product positive. | Sandholm §13.4.2 | MML §3.4; Sandholm (2010) §5.2 |
+| Families of evolutionary dynamics | Exponential, log and the logit choice rule | The logit rule chooses each strategy with probability proportional to $\exp(\text{payoff}/\eta)$; small $\eta$ approaches the best response. | Sandholm §13.5.2, Ex. 13.12 | Boyd §3.1.5; Sandholm (2010) §6.2.3 |
+| Families of evolutionary dynamics | The argmax correspondence and differential inclusions | The best response dynamic moves toward a best response, which may be a set: the motion is a set of directions. | Sandholm §13.5.2 | Tadelis §6.4; Sandholm (2010) §6.1, §6.A |
+| Families of evolutionary dynamics | The positive part $[\,\cdot\,]_+$ | Excess payoff (BNN) and pairwise comparison (Smith) dynamics switch only toward strategies that do better: negative gaps are cut to zero. | Sandholm §13.5.3 | DB, *Deterministic Evolutionary Dynamics*; Sandholm (2010) §5.5-5.6 |
+| Potential games | Gradient, Jacobian and the symmetry test | A potential game has payoffs that are the gradient of one function; the test is that the Jacobian is symmetric. | Sandholm §13.6.1-13.6.3 | MML §5.2-5.3; Sandholm (2010) §3.1-3.2, §3.A |
+| Potential games | Maximising on the simplex: KKT and complementary slackness | Nash equilibria of a potential game are the points that satisfy the KKT conditions of maximising the potential. | Sandholm §13.6.4 | MML §7.2; Boyd §5.5; Sandholm (2010) §3.1.4 |
+| Potential games | Lyapunov functions | A function that rises along every solution proves convergence without solving the equation; in potential games the potential does this job. | Sandholm §13.6.5 | Sandholm (2010) §7.1.1, §7.B |
+| Potential games | Linearisation and eigenvalues | Near a rest point the dynamic behaves like its linear approximation; its eigenvalues decide local stability. | Sandholm §13.6.6, §13.7.5 | MML §4.2; Sandholm (2010) §8.A.2, §8.B |
 
 ## Day 3, Monday 14 December: stability, learning and noise
 
 | block | math tool | what it is for | used in | learn more |
 |---|---|---|---|---|
-| ESS and contractive games | First-order Taylor approximation | ESS conditions near a state compare payoffs to first order in the size of the invasion. | Sandholm §13.7.1; Durlauf-Blume, *Learning and Evolution in Games: ESS* | MML §5.8 |
-| ESS and contractive games | Negative (semi)definite matrices and the 2×2 test | Contractive games are those whose Jacobian is negative semidefinite on the simplex's directions. | Sandholm §13.7.2-13.7.3 | MML §3.2.3 |
-| ESS and contractive games | The monotonicity inequality $(y - x)^\top (F(y) - F(x)) \le 0$ | The same property stated without derivatives: moving toward a state lowers that state's relative payoff. | Sandholm §13.7.2, §13.7.4 | Sandholm (2010) ch. 3, 7 |
+| ESS and contractive games | First-order Taylor approximation | ESS conditions near a state compare payoffs to first order in the size of the invasion. | Sandholm §13.7.1; Durlauf-Blume, *Learning and Evolution in Games: ESS* | MML §5.8; Sandholm (2010) §3.A.6, §8.3.3 |
+| ESS and contractive games | Negative (semi)definite matrices and the 2×2 test | Contractive games are those whose Jacobian is negative semidefinite on the simplex's directions. | Sandholm §13.7.2-13.7.3 | MML §3.2.3; Sandholm (2010) §3.3.1-3.3.2, §8.A.4 |
+| ESS and contractive games | The monotonicity inequality $(y - x)^\top (F(y) - F(x)) \le 0$ | The same property stated without derivatives: moving toward a state lowers that state's relative payoff. | Sandholm §13.7.2, §13.7.4 | Sandholm (2010) §3.3.1 |
 | Heuristic and belief learning | Regret and regret matching | Regret is what you would have gained by always playing another action; regret matching plays each action in proportion to its positive regret. | Durlauf-Blume, *Adaptive Heuristics*; Sandholm §13.10.2 | Hart and Mas-Colell (2000) |
 | Heuristic and belief learning | Correlated equilibrium as linear inequalities | A correlated equilibrium is a distribution over action profiles that satisfies a list of linear inequalities: a linear programme. | Durlauf-Blume, *Adaptive Heuristics* | Boyd §4.3; MML §7.3.1 |
 | Heuristic and belief learning | Empirical frequencies and the Dirichlet belief | Fictitious play forecasts the opponent by past frequencies; this is Bayesian updating with a Dirichlet prior. | Durlauf-Blume, *Belief Learning* | MML §6.6.1 |
-| Noise and the long run | Markov chains and the transition matrix | Finite populations with noise move between states at random; a transition matrix moves a distribution one step. | Durlauf-Blume, *Stochastic Adaptive Dynamics*; Sandholm §13.10.1 | LPW §1.1; MCS ch. 20 |
-| Noise and the long run | The stationary distribution $\pi P = \pi$ | The long-run share of time spent in each state, whatever the starting point. | Durlauf-Blume, *Stochastic Adaptive Dynamics* | LPW §1.5 |
-| Noise and the long run | Birth-death chains and detailed balance | With two strategies the state moves one agent at a time, and the stationary distribution has a closed form. | Durlauf-Blume, *Stochastic Adaptive Dynamics*; Sandholm §13.10.1 | LPW §1.6, §2.5 |
-| Noise and the long run | Resistance and the tree formula | As noise vanishes, the stationary distribution concentrates on the states that are cheapest to reach, counted by trees. | Durlauf-Blume, *Stochastic Adaptive Dynamics* | MCS §11.10 |
-| Noise and the long run | Limits and orders of noise: $\varepsilon \to 0$, $\varepsilon^r$ | "Stochastically stable" is a statement about a limit: which states keep positive probability as the noise $\varepsilon$ goes to zero. | Durlauf-Blume, *Stochastic Adaptive Dynamics*; Sandholm §13.10.1 | Sandholm (2010) ch. 12 |
-| Noise and the long run | Absorbing chains and waiting times | How long a population stays in one convention before noise moves it to another. | Sandholm §13.10.1 | LPW §2.1; Sandholm (2010) §11.3 |
+| Noise and the long run | Markov chains and the transition matrix | Finite populations with noise move between states at random; a transition matrix moves a distribution one step. | Durlauf-Blume, *Stochastic Adaptive Dynamics*; Sandholm §13.10.1 | LPW §1.1; MCS ch. 20; Sandholm (2010) §10.C |
+| Noise and the long run | The stationary distribution $\pi P = \pi$ | The long-run share of time spent in each state, whatever the starting point. | Durlauf-Blume, *Stochastic Adaptive Dynamics* | LPW §1.5; Sandholm (2010) §11.1.2, §11.A |
+| Noise and the long run | Birth-death chains and detailed balance | With two strategies the state moves one agent at a time, and the stationary distribution has a closed form. | Durlauf-Blume, *Stochastic Adaptive Dynamics*; Sandholm §13.10.1 | LPW §1.6, §2.5; Sandholm (2010) §11.2.1, §11.1.3 |
+| Noise and the long run | Resistance and the tree formula | As noise vanishes, the stationary distribution concentrates on the states that are cheapest to reach, counted by trees. | Durlauf-Blume, *Stochastic Adaptive Dynamics* | MCS §11.10; Sandholm (2010) §12.5.2, §12.A |
+| Noise and the long run | Limits and orders of noise: $\varepsilon \to 0$, $\varepsilon^r$ | "Stochastically stable" is a statement about a limit: which states keep positive probability as the noise $\varepsilon$ goes to zero. | Durlauf-Blume, *Stochastic Adaptive Dynamics*; Sandholm §13.10.1 | Sandholm (2010) §12.1 |
+| Noise and the long run | Absorbing chains and waiting times | How long a population stays in one convention before noise moves it to another. | Sandholm §13.10.1 | LPW §2.1; Sandholm (2010) §11.3, §11.A.3 |
 
 ## Notes
 
