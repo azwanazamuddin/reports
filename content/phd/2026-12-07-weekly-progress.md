@@ -21,8 +21,12 @@ Azwan
     - Problem statement drafted; Introduction and literature review started; novelty check under way.
     - The idea, the overall progress and my questions for Sensei: <a href="/phd/2026-12-08-isttt-progress" data-router-ignore data-no-popover>ISTTT 2027 progress report</a> (password).
   - Collaboration with UBC: review of a latent class dynamic discrete choice model
-    - Checked each step of the likelihood, the posterior class probabilities, both gradients and the value-function gradient recursion, against the code.
-    - Findings: the likelihood and gradients are correct and the code matches the note; one assumption should be stated explicitly.
+    - The code was shared on Friday (4 Dec), and I started the review on Monday.
+    - What I checked: every file and notebook, with tests on small versions of the model (small enough to list every possible week, so each equation can be checked exactly) and a small Monte Carlo study (simulate, then estimate, 100 times).
+    - The code is correct: the utility, value function, choice probabilities, likelihood, gradients and simulation. The tests caught all ten errors I planted to make sure they could.
+    - The problem is the optimiser: with two classes the likelihood is not concave. From the true values every run reaches the best fit, but from other starting values many runs end with one class empty, and the optimiser still reports success. So one run is not enough; we need several starting values (as McCarthy et al. 2025 do), and perhaps the EM algorithm for better starting values.
+    - The Monday starting state assumes nobody worked the day before the survey week. When that is wrong, the habit effect comes out too low. This is the initial conditions problem, to discuss together.
+    - When the classes are similar, one week of data is not enough to tell people apart. So how different we expect the working styles to be should be settled before the specification.
   - Lab sharing session (3 Dec): [how I use AI in my research](/phd/2026-12-03-ai-workflow-sharing).
 - Doing
   - Finishing the camp learning, beyond my own part, so that I can take part in every discussion.
