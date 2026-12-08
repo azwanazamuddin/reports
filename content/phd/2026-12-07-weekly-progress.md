@@ -19,7 +19,7 @@ Azwan
     - So I made decks that show the idea of each mathematical tool: about twenty one-idea decks and three on Markov chains, stationary distributions and flows on a line. They are not short (about a hundred slides in all), so they are too much to read in full; I hope they help camp participants to skim them and then check the details in the proper references.
   - ISTTT 2027 (extended abstract due 15 January)
     - Problem statement drafted; Introduction and literature review started; novelty check under way.
-    - The idea and the overall progress will be in a separate password-protected page (to follow).
+    - The idea, the overall progress and my questions for Sensei: <a href="/phd/2026-12-08-isttt-progress" data-router-ignore data-no-popover>ISTTT 2027 progress report</a> (password).
   - Collaboration with UBC: review of a latent class dynamic discrete choice model
     - Checked each step of the likelihood, the posterior class probabilities, both gradients and the value-function gradient recursion, against the code.
     - Findings: the likelihood and gradients are correct and the code matches the note; one assumption should be stated explicitly.
