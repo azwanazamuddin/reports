@@ -62,6 +62,7 @@ Each link opens the deck at the tool's first slide. Every tool starts from zero,
 | [The average never moves anyone](https://azwanazamuddin.github.io/reports/slides/camp-math/#/average) | only payoff differences make people switch |
 | [Projection: drop the part along the vector of ones](https://azwanazamuddin.github.io/reports/slides/camp-math/#/projection) | keeping only the part of the payoffs that matters, Φ F = F − average |
 | [The geometry of population games](https://azwanazamuddin.github.io/reports/slides/camp-math/#/geometry) | payoffs drawn as arrows; Nash where no allowed move pays |
+| [Three strategies: the triangle](https://azwanazamuddin.github.io/reports/slides/camp-math/#/triangle) | the state space as a triangle in 3-D, read flat; Nash inside, on the sides and at the corners |
 | [Optional: the projection as a matrix Φ](https://azwanazamuddin.github.io/reports/slides/camp-math/#/matrix-form) | the same projection written as I − (1/n)11ᵀ, and why it works for any number of strategies |
 
 **[Part 3 · Day 2, Sun 13 Dec: how a population moves](https://azwanazamuddin.github.io/reports/slides/camp-math/#/part-day2)**
