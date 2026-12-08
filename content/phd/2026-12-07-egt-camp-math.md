@@ -58,10 +58,11 @@ Each link opens the deck at the tool's first slide. Every tool starts from zero,
 | [The running example C2](https://azwanazamuddin.github.io/reports/slides/camp-math/#/c2) | the coordination game used all through the deck |
 | [Inner products and right angles](https://azwanazamuddin.github.io/reports/slides/camp-math/#/inner-product) | when two arrows point the same way, and when at 90° |
 | [Moves and the one direction no move takes](https://azwanazamuddin.github.io/reports/slides/camp-math/#/moves) | switching players always adds up to zero; "everyone up together" is never a move |
-| [Payoffs as arrows: average and gaps](https://azwanazamuddin.github.io/reports/slides/camp-math/#/gaps) | only payoff differences make people switch |
-| [The vector of ones, rows and columns](https://azwanazamuddin.github.io/reports/slides/camp-math/#/ones) | "the same amount to everyone", written as a vector |
-| [Projection and the matrix Φ](https://azwanazamuddin.github.io/reports/slides/camp-math/#/projection) | keeping only the part of the payoffs that matters, and why it is built from the vector of ones |
+| [Payoffs as arrows](https://azwanazamuddin.github.io/reports/slides/camp-math/#/gaps) | at each state the payoffs form one arrow |
+| [The average never moves anyone](https://azwanazamuddin.github.io/reports/slides/camp-math/#/average) | only payoff differences make people switch |
+| [Projection: drop the part along the vector of ones](https://azwanazamuddin.github.io/reports/slides/camp-math/#/projection) | keeping only the part of the payoffs that matters, Φ F = F − average |
 | [The geometry of population games](https://azwanazamuddin.github.io/reports/slides/camp-math/#/geometry) | payoffs drawn as arrows; Nash where no allowed move pays |
+| [Optional: the projection as a matrix Φ](https://azwanazamuddin.github.io/reports/slides/camp-math/#/matrix-form) | the same projection written as I − (1/n)11ᵀ, and why it works for any number of strategies |
 
 **[Part 3 · Day 2, Sun 13 Dec: how a population moves](https://azwanazamuddin.github.io/reports/slides/camp-math/#/part-day2)**
 
