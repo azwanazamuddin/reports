@@ -27,6 +27,7 @@ Azwan
     - The problem is the optimiser: with two classes the likelihood is not concave. From the true values every run reaches the best fit, but from other starting values many runs end with one class empty, and the optimiser still reports success. So one run is not enough; we need several starting values (as McCarthy et al. 2025 do), and perhaps the EM algorithm for better starting values.
     - The Monday starting state assumes nobody worked the day before the survey week. When that is wrong, the habit effect comes out too low. This is the initial conditions problem, to discuss together.
     - When the classes are similar, one week of data is not enough to tell people apart. So how different we expect the working styles to be should be settled before the specification.
+    - I will send the feedback to Shafie today (8 Dec).
   - Lab sharing session (3 Dec): [how I use AI in my research](/phd/2026-12-03-ai-workflow-sharing).
 - Doing
   - Finishing the camp learning, beyond my own part, so that I can take part in every discussion.
