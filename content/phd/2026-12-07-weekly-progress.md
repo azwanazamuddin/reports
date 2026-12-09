@@ -33,7 +33,7 @@ Azwan
   - Finishing the camp learning, beyond my own part, so that I can take part in every discussion.
   - Drafting my camp slides.
   - A first draft of the ISTTT extended abstract, the Introduction and literature review first. For the model and experiments part I would like Sensei's guidance, since this is my first paper of this kind: could we schedule a meeting for it?
-  - Part B paper: waiting for the supervisor review of the remaining sections. I can present it at a seminar or a separate meeting to review it together, or write a version framed as a computational framework instead of theorems.
+  - Part B paper: waiting for the supervisor review of the remaining sections. I can present it at a seminar or a separate meeting to review it together.
 - To Do
   - Game theory study camp, 12-14 December.
   - ISTTT: design and break down the proofs and numerical experiments; confirm the novelty positioning.
