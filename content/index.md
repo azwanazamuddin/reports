@@ -22,6 +22,7 @@ actually requires.
 
 ## Reports and decks, newest first
 
+- **10 Dec 2026** · [Tadelis, *Game Theory: An Introduction*, chapters 1-6 in one deck](/phd/2026-12-10-tadelis-deck). A skim guide in the book's order, with a summary, an outline and a concept index; the [deck](/slides/tadelis/). Prepared with Claude (AI).
 - **7 Dec 2026** · [The basic maths behind the evolutionary game theory study camp](/phd/2026-12-07-egt-camp-math). Every basic math tool the camp readings use, day by day, what each is for, and a book to learn it from; with a step-by-step [deck](/slides/camp-math/). Prepared with Claude (AI).
 - **Living page** · [Knowledge map: from basics to my research](/phd/knowledge-map). How the maths, six core fields (discrete choice, dynamic choice, entropy, optimal transport, traffic equilibrium, game theory) and my research connect, one arrow per idea that carries over.
 - **Living page** · [Learning plan: schedule and roadmap](/phd/learning-plan). The current study schedule to the game theory camp (12 Dec) and the ISTTT abstract (15 Jan), and the full roadmap.
