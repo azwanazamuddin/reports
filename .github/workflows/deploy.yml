@@ -78,6 +78,7 @@ jobs:
           # private decks and pages must ship encrypted, never as plain text
           for p in phd/2026-10-13-paper-a-deck.html phd/2026-10-13-gradient-speedup.html \
                    phd/2026-12-08-isttt-progress.html \
+                   phd/2026-12-08-isttt-code-staging-mask.html phd/2026-12-08-isttt-code-check-derivation.html \
                    slides/paper-a-progress/index.html slides/phd-framework/index.html \
                    slides/constraint-framing/index.html slides/ddcm-codebase/index.html; do
             grep -q staticrypt "public/$p" || { echo "not encrypted: $p"; exit 1; }
