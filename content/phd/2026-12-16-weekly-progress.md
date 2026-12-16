@@ -24,8 +24,9 @@ Azwan
   - Questions:
     1. If a fixed planning order is unrealistic, what should a model do: make the order irrelevant (as logit does), or model different orders for different people?
     2. For the car-sharing case, which explanation is more plausible behaviourally: the order in which people plan their day, or how far ahead they look (the discount factor)?
-    3. Where would the value of this direction be: choice-model theory, travel behaviour, or policy evaluation (for example of car sharing)? I have not found yet where it is worth it.
-    4. Do you know data, in Japan or elsewhere, that record when an activity or a mode was planned?
+    3. Could this be the reason, in the first place, why constraint heterogeneity matters? If a person never takes the bus, it may be a constraint, or it may come from how the person plans the day or looks ahead. On the data the two can look the same, but they respond differently to a policy such as car sharing, so only a model that represents each person's own constraints could tell them apart.
+    4. Where would the value of this direction be: choice-model theory, travel behaviour, or policy evaluation (for example of car sharing)? I have not found yet where it is worth it.
+    5. Do you know data, in Japan or elsewhere, that record when an activity or a mode was planned?
 
 - Done
   - ISTTT 2027 (extended abstract due 15 January)
