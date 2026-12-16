@@ -20,7 +20,7 @@ Azwan
 - Questions for today's discussion (the direction is not settled yet, so I would like your views rather than present results)
   - Context: the Part B model uses logit. In logit, the order in which a day is planned, and how far ahead a person looks, only shift probabilities a little. In a model that can give an option exactly zero probability (a sparse model), both can make an option appear or disappear completely.
   - Auld and Mohammadian (2012, p. 1387): activity-based models "assume some fixed planning order", and these "planning order assumptions are unrealistic". Under logit this does no harm, because the order does not change the result; in a sparse model the order chosen by the modeller becomes part of the result.
-  - The car-sharing case (Sensei's example): car sharing in the evening could make people start taking the bus in the morning. In a sparse model this happens only if the morning is planned first, or if the person values the future enough (a discount factor above some threshold).
+  - The car-sharing case (Sensei's example): car sharing in the evening could make people start taking the bus in the morning. In a sparse model this happens only if the morning is planned first and the person values the future enough (a discount factor above some threshold); under logit the morning bus rises a little in every case.
   - Questions:
     1. If a fixed planning order is unrealistic, what should a model do: make the order irrelevant (as logit does), or model different orders for different people?
     2. For the car-sharing case, which explanation is more plausible behaviourally: the order in which people plan their day, or how far ahead they look (the discount factor)?
