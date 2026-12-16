@@ -15,7 +15,7 @@ Azwan
   - The question: a recursive choice model can give an alternative zero probability because the person *cannot* choose it (a constraint) or because the person *will not* (a sparse consideration set). On one dataset the two look the same (Allen 2026), but they mean different things for policy: relaxing a constraint removes only the constraint zeros.
   - The approach: the same choice can be written in several ways, as one decision or as a first choice between groups followed by a choice within the group. Under logit every way gives the same probabilities (Fosgerau et al. 2013; Tran and Mai 2024). The report uses how each kind of zero responds to such a change.
   - A small worked example with four paths: under logit nothing changes; under sparsemax (a perturbation that gives exact zeros) a path that is zero as one decision becomes positive when the choice is split into two steps, while a blocked path stays zero in every version. The report shows every number step by step, a review of Allen (2026), the plan and my questions.
-  - **The direction is being revised after the meeting on 15 Dec**: the way the choice is split is now read as the *order in which people plan* their day. Today's discussion is about this revision.
+  - **The direction is being revised after the meeting with Sensei on 15 Dec.** Today I would like to discuss the points from that meeting with the lab.
 - Part B paper, as context for today's discussion: <a href="/phd/2026-12-16-part-b-paper" data-router-ignore data-no-popover>Part B paper, working draft</a> (password; still under review with Sensei, abstract not written yet).
 
 - Done
