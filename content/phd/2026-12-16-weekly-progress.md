@@ -29,13 +29,9 @@ Azwan
     - Deck for lessons 20-21 extended, with a new figure on imitation in two steps and two short animations.
     - A page on stability for the camp discussion.
 - Doing
-  - Fixing the ISTTT objective (today's discussion).
-  - Four decisions on what the ISTTT paper claims, starting with when sparse models make two options complements while logit does not.
-  - Which code pages of the ISTTT report to publish.
+  - ISTTT: discussing the direction with the lab today, after the meeting with Sensei on 15 Dec.
   - My camp talk (Young, pp. 325-332).
   - Part B paper: full review and proofs.
 - To Do
+  - ISTTT: settle the direction and the objective from today's discussion, then continue the derivation.
   - Deck for lesson 23 (evolutionarily stable strategies and stability).
-  - ISTTT: when splitting a choice into steps enlarges the set of options with positive probability under sparsemax (not always).
-  - Literature on reinforcement learning with Tsallis entropy (regularised Markov decision processes).
-  - A correction in my notes on which theorem of Baez et al. (2011) characterises Shannon entropy.
