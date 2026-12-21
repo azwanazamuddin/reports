@@ -37,16 +37,10 @@ Azwan
   - ISTTT 2027 (extended abstract due 15 January)
     - A small test of Allen's (2026) equivalence between constraints and consideration sets in a recursive day model: it holds for whole days, but not for the first decision of the day on its own, because of selection (17 Dec).
     - A fact check of a map of how consideration sets could enter our model (17 Dec).
-    - A plan for a stochastic activity-based bottleneck model; reading notes on scheduling preferences (de Palma and Fosgerau 2011) and on duration-dependent utility; a check of which constraints in the constraint-DDCM paper are hard (impossible) and which are soft (costly) (18 Dec).
-    - A toy logit bottleneck with one trip: fixed-point iteration converges when the logit scale is 2 euro, but oscillates at 1 euro, although the equilibrium is known to be unique (de Palma et al. 1983). So a better solver is needed before the bottleneck examples (18 Dec).
+    - A plan for a stochastic activity-based bottleneck model; reading notes on scheduling preferences (de Palma and Fosgerau 2011) and on duration-dependent utility (18 Dec).
     - Decision: build the continuous-time activity-based DDCM first, as a standalone argument and the fallback for 15 January; the bottleneck comes after it (19 Dec).
   - Lab seminar deck on the new direction (20-21 Dec)
     - Each paper is presented from the paper first, with pages cited, and our adaptation after it.
-    - Toy findings while building it (my own derivations, not yet reviewed):
-      - With a switch constant charged once per time step, the value of a toy day grows without limit as the step shrinks (6.26, 8.18, 13.52, 26.30 and 47.91 for steps of 60, 15, 5, 2 and 1 minutes). With a switching rate per hour it converges (7.54, 8.18, 8.39, 8.46, 8.49; limit 8.51).
-      - In the same toy, the chance of switching at least once in an hour is 0.21, 0.69 and 0.95 with a constant (steps of 60, 15 and 6 minutes), but 0.21, 0.28 and 0.30 with a rate (limit 0.31).
-      - Per-switch constants estimated on a 10-minute grid therefore hold only for that grid.
-      - On a grid, a closing time is recorded late: a shop that closes at 5.5 h closes at 6 h on a one-hour grid.
   - Learning
     - Game theory: a deck and an animation on evolutionarily stable strategies and stability.
 - Doing
