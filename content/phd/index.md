@@ -19,6 +19,7 @@ which of those differences genuinely need their own computation. The full framin
 
 ## Reports and decks, newest first
 
+- **21 Dec 2026** · [Weekly progress: 17 to 21 December (half week)](/phd/2026-12-21-weekly-progress). A new direction for ISTTT: from Supernak's temporal utility to a continuous-time activity-based DDCM, then an activity-based bottleneck model; the plan and its fallback, toy findings on why the time step matters, and comments from the group meeting.
 - **Living page** · [Knowledge map: from basics to my research](/phd/knowledge-map). How the maths, six core fields (discrete choice, dynamic choice, entropy, optimal transport, traffic equilibrium, game theory) and my research connect, one arrow per idea that carries over.
 - **Living page** · [Learning plan: schedule and roadmap](/phd/learning-plan). The current study schedule to the game theory camp (12 Dec) and the ISTTT abstract (15 Jan), and the full roadmap.
 - **8 Dec 2026** · <a href="/phd/2026-12-08-isttt-progress" data-router-ignore data-no-popover>ISTTT 2027: progress report and questions for Sensei</a> (password), updated 9 Dec. For the meeting: the novelty check and the main objective. Also the background as messages with evidence, the review of Allen (2026), the review of Caplin et al. (2019, 2022) in progress, and how the derivations and experiments will proceed.

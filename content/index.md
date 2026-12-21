@@ -22,6 +22,7 @@ actually requires.
 
 ## Reports and decks, newest first
 
+- **21 Dec 2026** · [Weekly progress: 17 to 21 December (half week)](/phd/2026-12-21-weekly-progress). A new direction for ISTTT: from Supernak's temporal utility to a continuous-time activity-based DDCM, then an activity-based bottleneck model; the plan and its fallback, toy findings on why the time step matters, and comments from the group meeting.
 - **10 Dec 2026** · [Tadelis, *Game Theory: An Introduction*, chapters 1-6 in one deck](/phd/2026-12-10-tadelis-deck). A skim guide in the book's order, with a summary, an outline and a concept index; the [deck](/slides/tadelis/). Prepared with Claude (AI).
 - **7 Dec 2026** · [The basic maths behind the evolutionary game theory study camp](/phd/2026-12-07-egt-camp-math). Every basic math tool the camp readings use, day by day, what each is for, and a book to learn it from; with a step-by-step [deck](/slides/camp-math/). Prepared with Claude (AI).
 - **Living page** · [Knowledge map: from basics to my research](/phd/knowledge-map). How the maths, six core fields (discrete choice, dynamic choice, entropy, optimal transport, traffic equilibrium, game theory) and my research connect, one arrow per idea that carries over.
