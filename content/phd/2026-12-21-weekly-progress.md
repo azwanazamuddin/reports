@@ -1,5 +1,5 @@
 ---
-title: "Weekly progress: 17 to 22 December (half week)"
+title: "Weekly progress: 17 to 21 December (half week)"
 type: report
 status: draft
 created: 2026-12-21
@@ -55,9 +55,9 @@ Azwan
     - A fact check of a map of how consideration sets could enter our model (17 Dec).
     - A plan for a stochastic activity-based bottleneck model, with reading notes on scheduling preferences (de Palma and Fosgerau 2011) and on duration-dependent utility (18 Dec).
     - Decision: build the continuous-time activity-based DDCM first, as a standalone argument and the fallback for 15 January; the bottleneck comes after it (19 Dec).
-    - Proof notes for the continuous-time model and the bottleneck, written with AI help: the value equation, the switching rate, the likelihood of a day, and why the step matters. They are my own derivations, not reviewed yet, and I still need to learn and check each step (20-22 Dec).
+    - Proof notes for the continuous-time model and the bottleneck, written with AI help: the value equation, the switching rate, the likelihood of a day, and why the step matters. They are not reviewed yet, and I still need to learn and check each step (20-21 Dec).
     - Reading notes on de Palma, Ben-Akiva, Lefèvre and Litinas (1983) for the bottleneck (21 Dec).
-  - Lab seminar deck on the new direction, finished: <a href="/slides/isttt-direction-progress/" data-router-ignore data-no-popover>progress deck</a> (password) (20-22 Dec)
+  - Lab seminar deck on the new direction, finished: <a href="/slides/isttt-direction-progress/" data-router-ignore data-no-popover>progress deck</a> (password) (20-21 Dec)
     - Each paper is presented from the paper first, with pages cited, and our adaptation after it. Slides mark which parts come from a paper and which are ours.
     - New parts: why the step size matters and how it relates to our sub-step rule for travel times, what it means for results and policy, how the masks and closing times of the constraint-DDCM paper carry over, simulating a day forward, and how the likelihood of a day is computed.
     - Short animations: what a differential equation is, solving it step by step on the day graph, and simulating one day and many days.
